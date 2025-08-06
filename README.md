@@ -1,3 +1,7 @@
+📱 Frontend Mobile – React Native (Mini TMS)
+Ce dépôt héberge l’application mobile du projet Mini TMS, conçue avec React Native 0.77.0, Node.js 22.13.1 et npm 10.9.2. Elle permet aux utilisateurs de gérer conducteurs, véhicules, trajets et de consulter les statistiques via une interface mobile intuitive.
+Le projet suit une structure modulaire, utilise l’authentification sécurisée via JWT, et s’intègre avec l’API Spring Boot. Il est prêt à être conteneurisé et déployé dans un environnement Dockerisé avec CI/CD GitLab.
+
 <<<<<<< HEAD
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
